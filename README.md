@@ -13,6 +13,16 @@ valuation, scenario forecasting, and (planned) an AI research assistant that cit
 > comes from the free, keyless Tej API. US companies via SEC EDGAR remain available as an
 > optional market. See the feature matrix in [`SYSTEM_FLOW.md`](SYSTEM_FLOW.md).
 
+## Product overview
+
+| | |
+|---|---|
+| **Problem** | Retail investors and early-stage analysts researching Indian companies jump between exchange sites, annual-report PDFs and spreadsheets. The data is scattered, valuation models are rebuilt by hand, and generic AI chatbots state numbers they cannot source. |
+| **Users** | DIY investors, finance/MBA students and junior equity analysts who need institutional-style analysis without a Bloomberg terminal. |
+| **What I shipped** | One workspace: NSE/BSE company search → financial statements and ratios → DCF, WACC, forecast and comparables calculators → watchlists → annual-report upload → an AI research assistant whose every citation is **verified against the source text** (unsourced figures are flagged) → exportable research reports. |
+| **Key product decisions** | **India-first** (moved from a US/SEC start because the target user researches NSE/BSE) · **free, keyless data only**, so anyone can run it · **works offline on clearly labelled demo data** · AI is **optional**: the product is fully useful without an API key · data providers sit behind one interface, so sources can be swapped without touching features. |
+| **Delivery** | Scoped as 8 roadmap phases (0–7), all shipped. Quality gated by **200+ backend tests** plus frontend unit and Playwright E2E tests, CI on GitHub Actions, and a final security audit phase. |
+
 ## Stack
 
 | Layer | Technology |
